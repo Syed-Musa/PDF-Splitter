@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Odd and Even PDF Splitter</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Odd and Even PDF Splitter</h1>
+  <p>Your PDF stays on this device. Nothing is uploaded anywhere.</p>
+
+  <input type="file" id="file" accept="application/pdf,.pdf">
+
+
+  <button id="oddBtn" disabled>Save odd pages</button>
+  <button id="evenBtn" disabled>Save even pages</button>
+  <div id="status" role="status">Choose a PDF to start.</div>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
